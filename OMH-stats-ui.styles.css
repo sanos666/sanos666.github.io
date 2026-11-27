@@ -8,14 +8,19 @@
 .app-footer[b-187zm7y90g] {
     background-color: #1a1a1a;
     color: #aaa;
-    display: flex;
-    justify-content: space-between;
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
     align-items: center;
     padding: 1rem 1.5rem;
     font-size: 0.85rem;
 }
 
+.footer-source[b-187zm7y90g] {
+    text-align: center;
+}
+
 .bmc-link[b-187zm7y90g] {
+    justify-self: end;
     color: #f5a623;
     text-decoration: none;
     font-weight: 600;
